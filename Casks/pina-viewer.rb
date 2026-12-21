@@ -3,8 +3,8 @@
 # (two-space indent, this word order). Everything here is public: English only.
 
 cask "pina-viewer" do
-  version "1.0.1"
-  sha256 "4e996d97d937abbc85b088fa639bdc40d1596b87e029e3c9187f7adcea965c04"
+  version "1.0.2"
+  sha256 "b570b8782a96d61c455cff3e638b09e5091b88457f7027422f0c60494f0a13e2"
 
   url "https://github.com/ayrapps/pina-viewer/releases/download/v#{version}/PinaViewer-#{version}.zip"
   name "Pina Viewer"
